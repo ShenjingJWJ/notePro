@@ -1,0 +1,26 @@
+# Domain-specific OCR vocabulary. Replace with your own exam or textbook word list if needed.
+aggression
+aggressive
+ambassador
+commentary
+commentator
+congress
+congressional
+conquer
+conquest
+embassy
+eminence
+eminent
+exception
+exceptional
+fabulous
+magnificent
+magnify
+magnitude
+outstanding
+parliament
+parliamentary
+prominence
+prominent
+remarkable
+terrific

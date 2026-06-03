@@ -1,0 +1,8 @@
+paddlepaddle
+paddleocr
+python-docx
+reportlab
+Pillow
+pdf2image
+pyspellchecker
+requests
